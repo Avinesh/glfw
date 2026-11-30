@@ -69,6 +69,12 @@ These will pull in all other dependencies.
 sudo dnf install wayland-devel libxkbcommon-devel libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel
 ```
 
+On SLES and openSUSE:
+
+```sh
+sudo zypper install wayland-devel libxkbcommon-devel libXcursor-devel libXi-devel libXinerama-devel libXrandr-devel
+```
+
 On FreeBSD you will need the `wayland`, `libxkbcommon` and `evdev-proto` packages to
 compile for Wayland.  The X11 headers are installed along the end-user X11 packages, so if
 you have an X server running you should have the headers as well.  If not, install the
